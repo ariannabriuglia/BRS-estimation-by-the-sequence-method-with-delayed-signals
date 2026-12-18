@@ -8,7 +8,7 @@
 ## Setup
 
 ```bash
-git clone [https://github.com/ariannabriuglia/BRS-estimation-by-the-sequence-method-with-delayed-signals.git](https://github.com/ariannabriuglia/BRS-estimation-by-the-sequence-method-with-delayed-signals.git)
+git clone https://github.com/ariannabriuglia/BRS-estimation-by-the-sequence-method-with-delayed-signals.git
 cd BRS-estimation-by-the-sequence-method-with-delayed-signals
 pip install numpy scipy pandas matplotlib plotly wfdb statsmodels pingouin jupyter
 ```
