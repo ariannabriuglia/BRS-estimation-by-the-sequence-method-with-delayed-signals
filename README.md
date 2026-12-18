@@ -8,7 +8,7 @@
 ## Setup
 
 ```bash
-git clone https://github.com/ariannabriuglia BRS-estimation-by-the-sequence-method-with-delayed-signals.git
+git clone [https://github.com/ariannabriuglia/BRS-estimation-by-the-sequence-method-with-delayed-signals.git](https://github.com/ariannabriuglia/BRS-estimation-by-the-sequence-method-with-delayed-signals.git)
 cd BRS-estimation-by-the-sequence-method-with-delayed-signals
 pip install numpy scipy pandas matplotlib plotly wfdb statsmodels pingouin jupyter
 ```
@@ -25,6 +25,6 @@ Launch Jupyter and open `Project.ipynb`, then run all cells
 
 ## Documentation
 
-To built this project I have used the following paper:
+This project was developed based on the following reference paper:
 
   - Martínez-García, P., Lerma, C., & Infante, O. (2012). Baroreflex sensitivity estimation by the sequence method with delayed signals. Clinical Autonomic Research, 22(6), 289-297: https://doi.org/10.1007/s10286-012-0173-7 
